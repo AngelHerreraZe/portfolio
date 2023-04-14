@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,500;1,700&display=swap');
+
+:root{
+    --main-bg-color: #FFFFFF;
+    --navbar-color: #b3b3b3;
+    --text: #000000;
+}
+
+body.dark {
+    --main-bg-color: #222222;
+    --text: #FFFFFF;
+    --navbar-color: #000000;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: var(--text);
+}
+
+h1 {
+    font-size: 4rem;
+    font-weight: bolder;
+    padding: 1rem;
+    color: var(--text);
+}
+
+h2 {
+    font-size: 3rem;
+    padding: 1rem;
+    color: var(--text);
+}
+
+p {
+    font-size: 1.5rem;
+    padding: .5rem;
+    color: var(--text);
+}
+
+.utility-bar{
+    position: fixed;
+    top: calc(50% - 150px);
+    left: 5%;
+    width: 70px;
+    height: 200px;
+    background-color: rgba(53, 53, 53, 0.406);
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.btn-language{
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 45px;
+}
+
+.main-body{
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: var(--main-bg-color);
+}
+
+.navbar {
+    width: 100vw;
+    height: 4rem;
+    background-color: var(--navbar-color);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem 10%;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.navbar-group{
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+}
+
+.navbar-item{
+    font-size: 1.2rem;
+}
+
+.home {
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-left{
+    width: 30vw;
+    margin: 10vw;
+}
+
+.home-right{
+    width: 30vw;
+}
+
+.home-img{
+    width: 35%;
+    border-radius: 50%;
+}
+
+.icons{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    gap: 4rem;
+}
+
+.icon{
+    width: 50px; 
+    height: 50px;
+}
+
+.skills-container {
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 5rem;
+    grid-template-rows: minmax(100px, 25%);
+    margin: 2rem 0;
+    justify-items: center;
+    align-items: center;
+}
+
+.skill-card{
+    width: 80%;
+    text-align: center;
+}
+
+.skill-img{
+    width: 150px;
+    height: 150px;
+}
+
+.habilities {
+    grid-column: 1 / 4;
+}
+
+.about-me{
+    width: 60vw;
+    text-align: center;
+}
