@@ -47,6 +47,10 @@ p {
     color: var(--text);
 }
 
+.color {
+    color: var(--text)
+}
+
 .utility-bar{
     position: fixed;
     top: calc(50% - 150px);

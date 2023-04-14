@@ -11,7 +11,7 @@ const UtilityBar = () => {
     return (
          <div className='utility-bar'>
             {isEnglish ? <div className='btn-language' onClick={()  => dispatch(setIsEnglishThunk(false))}>🇪🇸</div> : <div className='btn-language' onClick={()  => dispatch(setIsEnglishThunk(true))}>🇬🇧</div>}            
-            {isDark ? <i onClick={()  => dispatch(setIsDarkThunk(false))} style={{fontSize: "48px"}} className='bx bx-sun'></i>: <i onClick={()  => dispatch(setIsDarkThunk(true))} style={{fontSize: "48px"}} className='bx bx-moon'></i>}   
+            {isDark ? <i onClick={()  => dispatch(setIsDarkThunk(false))} style={{fontSize: "48px"}} className='bx bx-sun color'></i>: <i onClick={()  => dispatch(setIsDarkThunk(true))} style={{fontSize: "48px"}} className='bx bx-moon color'></i>}   
         </div>
     );
 };
