@@ -2,7 +2,7 @@ import { createSlice } from '@reduxjs/toolkit';
 
 export const isDarkSlice = createSlice({
     name: 'isDark',
-    initialState: false,
+    initialState: true,
     reducers: {
         setIsDark: (state, action) => {
             const isDark = action.payload;

@@ -2,7 +2,7 @@ import { createSlice } from '@reduxjs/toolkit';
 
 export const isEnglishSlice = createSlice({
     name: 'isEnglish',
-    initialState: false,
+    initialState: true,
     reducers: {
         setIsEnglish: (state, action) => {
             const isEnglish = action.payload;
