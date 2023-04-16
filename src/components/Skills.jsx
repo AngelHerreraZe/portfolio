@@ -33,8 +33,6 @@ const Skills = () => {
             document.body.classList.remove("dark")
         }
     }, [isDark])
-
-    console.log(isDark);
     return (
         <div id='skills' className='skills-container'>
             <div className='habilities'>

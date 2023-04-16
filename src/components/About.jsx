@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useSelector } from 'react-redux';
 import languages from '../utils/languages';
+import resume from '../assets/pdf/ResumeAngel.pdf'
 
 const About = () => {
     const isEnglish = useSelector(state => state.isEnglish);
@@ -17,6 +18,7 @@ const About = () => {
         <div className='about-me'>
             <h2>{texts.aboutTitle}</h2>
             <p>{texts.aboutDescription}</p>
+            <a href={resume} rel="noopener noreferrer" download className='cv-button'>{texts.resumeButton}</a>
         </div>
     );
 };

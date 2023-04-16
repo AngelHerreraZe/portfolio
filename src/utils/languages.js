@@ -11,6 +11,7 @@ const languages = [{
     softSkillsTroubleSolutions: 'Resolución de problemas',
     softSkillsComunication: 'Comunicación',
     techsTitle: 'Tecnologías que manejo',
+    resumeButton: 'Curriculum',
   },
   en: {
     greetings: 'Hello, i am',
@@ -24,6 +25,7 @@ const languages = [{
     softSkillsTroubleSolutions: 'Problem solving',
     softSkillsComunication: 'Comunication',
     techsTitle: 'Technologies I manage',
+    resumeButton: 'Resume',
   }
 }]
 

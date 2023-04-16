@@ -9,7 +9,6 @@
 
 body.light {
     --main-bg-color: #f7f7f7;
-    --primary-color: #54fbf0;
     --text: #000000;
     --image-backgroud: linear-gradient(0deg, rgba(247,247,247,1) 0%, rgba(84,251,240,1) 32%);
 }
@@ -41,8 +40,8 @@ h1 {
     color: var(--text);
 }
 
-h3 {
-    font-size: 1rem;
+h2 {
+    font-size: 1.5rem;
     color: var(--text);
 }
 
@@ -71,13 +70,8 @@ p {
 
 .main-body{
     max-width: 992px;
-    display: flex;
-    flex-direction: column;
-    align-content: center;
-    justify-content: center;
-    text-align: center;
     background: var(--main-bg-color);
-    position: relative;
+    margin: 0 auto;
 }
 
 .navbar {
@@ -105,7 +99,6 @@ p {
 }
 
 .home {
-    width: 100vw;
     height: 100vh;
     display: flex;
     flex-direction: row;
@@ -124,7 +117,7 @@ p {
 .home-img{
     width: 60%;
     border-radius: 50% 50% 10px 10px;
-    background: var(--image-backgroud)
+    background: var(--image-backgroud);
 }
 
 .icons-container{
@@ -147,12 +140,12 @@ p {
 
 .icon:hover{
     background-color: var(--primary-color);
-    color: var(--text);
+    color: var(--main-bg-color);
     transition-duration: 2s;
 }
 
 .skills-container {
-    width: 80%;
+    width: 100%;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-gap: 5rem;
@@ -177,6 +170,28 @@ p {
 }
 
 .about-me{
-    width: 60vw;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
     text-align: center;
+    margin: 0 auto;
+}
+
+.cv-button{
+    width: 200px;
+    height: 50px;
+    border: 2px var(--primary-color) solid;
+    color: var(--primary-color);
+    padding: .7rem;
+    margin-top: 3rem;
+    font-size: 1.2rem;
+    border-radius: 15px;
+}
+
+.cv-button:hover{
+    background-color: var(--primary-color);
+    color: var(--main-bg-color);
+    transition-duration: 2s;
 }
