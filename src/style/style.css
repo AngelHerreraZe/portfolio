@@ -69,23 +69,27 @@ p {
 }
 
 .main-body{
-    max-width: 992px;
+    width: 100%;
     background: var(--main-bg-color);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     margin: 0 auto;
 }
 
 .navbar {
-    min-width: 992px;
-    max-width: 992px;
+    width: 100%;
     height: 4rem;
     background-color: var(--main-bg-color);
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    padding: 1rem 10%;
+    padding: 1rem 25%;
     position: fixed;
     top: 0;
-    left: calc(50% - 496px);
+    left: 0;
 }
 
 .navbar-group{
