@@ -2,6 +2,7 @@ import Main from './components/Main';
 import Skills from './components/Skills';
 import Experience from './components/Experience';
 import About from './components/About';
+import Work from './components/Work';
 
 function App() {
   return (
@@ -10,6 +11,7 @@ function App() {
       <About />
       <Skills />
       <Experience />
+      <Work />
     </div>
   )
 }

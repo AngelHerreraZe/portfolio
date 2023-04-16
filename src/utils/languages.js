@@ -12,6 +12,15 @@ const languages = [{
     softSkillsComunication: 'Comunicación',
     techsTitle: 'Tecnologías que manejo',
     resumeButton: 'Curriculum',
+    experienceTitle: 'Mi Experiencia',
+    experiencePositionAnexa: 'Asesor corporativo',
+    experienceTimeAnexa: 'Marzo 2016 - Enero 2022',
+    experienceDescriptionAnexa: 'Solucionar problemas de clientes, llenado de bitácoras, redacción de correos electrónicos. etc.',
+    experiencePositionCti: 'Soporte IT',
+    experienceTimeCti: 'Diciembre 2021 - Actual',
+    experienceDescriptionCti: 'Solución de problemas informáticos remoto, Configuración de equipos de cómputo, Configuración de multifuncionales, Solución de problemas de conectividad.',
+    workTitle: 'Mi trabajo',
+    workLiveDemo: 'Ir a la demostración ',
   },
   en: {
     greetings: 'Hello, i am',
@@ -26,6 +35,15 @@ const languages = [{
     softSkillsComunication: 'Comunication',
     techsTitle: 'Technologies I manage',
     resumeButton: 'Resume',
+    experienceTitle: 'My experience',
+    experiencePositionAnexa: 'Corporate Advisor',
+    experienceTimeAnexa: 'March 2016 - January 2022',
+    experienceDescriptionAnexa: 'Troubleshooting customer issues, filling out logs, drafting emails, etc.',
+    experiencePositionCti: 'IT Support',
+    experienceTimeCti: 'Decembre 2021 - Actual',
+    experienceDescriptionCti: 'Remote computer troubleshooting, Computer equipment configuration, Multifunctional configuration, Connectivity troubleshooting.',
+    workTitle: 'My work',
+    workLiveDemo: 'Go to live demo',
   }
 }]
 
