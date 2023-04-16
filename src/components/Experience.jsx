@@ -2,8 +2,8 @@ import React from 'react';
 
 const Experience = () => {
     return (
-        <div>
-            <h1>Experience</h1>
+        <div className='experience-body'>
+            <h2>Experience</h2>
         </div>
     );
 };
