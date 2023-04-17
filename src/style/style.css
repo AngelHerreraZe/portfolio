@@ -504,4 +504,9 @@ p {
     .work-item{
         width: 21rem;
     }
+
+    .home{
+        margin-bottom: 3.2rem;
+        height: 90vh;
+    }
 }
