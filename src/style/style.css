@@ -398,7 +398,7 @@ p {
 
 .send-button {
     background-color: var(--primary-color);
-    color: var(--main-bg-color);
+    color: black;
     display: inline-block;
     padding: .75rem 1rem;
     border-radius: .5rem;
@@ -406,6 +406,11 @@ p {
     border: none;
     font-size: 1.1rem;
     margin: 1rem;
+}
+
+.send-button:hover {
+    background-color: #92ffb5;
+    transition: 1s;
 }
 
 .form-title{
@@ -418,4 +423,8 @@ p {
 
 .a-contact{
     color: var(--primary-color);
+}
+
+.linkedin{
+    font-size: .8rem;
 }
