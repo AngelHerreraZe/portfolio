@@ -21,7 +21,7 @@ const Footer = () => {
                 <a href=""><p className='footer-text item'>{texts.experienceTitle}</p></a>
             </div>
             <div className='footer-icons-container'>
-                <a href="mailto:angelherrera1996@gmail.com"><i class='bx bx-envelope bx-sm footer-icon'></i></a>
+                <a href="mailto:angelherrera1996@gmail.com"><i className='bx bx-envelope bx-sm footer-icon'></i></a>
                 <a href="https://www.linkedin.com/in/angel-herrera-zer/" target='_blank'> <i className='bx bxl-linkedin bx-sm footer-icon' ></i> </a>
             </div>
             <p className='footer-text copy'>{texts.footerCopy}</p>
