@@ -155,14 +155,14 @@ p {
     width: 100%;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    row-gap: 3rem;
-    grid-template-rows: minmax(100px, 10%);
+    grid-template-rows: minmax(100px, 40%);
     justify-items: center;
     align-items: center;
+    gap: 2rem;
 }
 
 .skill-card {
-    width: 80%;
+    width: 50%;
     text-align: center;
     background-color: var(--card-background);
     padding: 1rem;
@@ -172,8 +172,8 @@ p {
 }
 
 .skill-img {
-    width: 150px;
-    height: 150px;
+    width: 100px;
+    height: 100px;
 }
 
 .habilities {
