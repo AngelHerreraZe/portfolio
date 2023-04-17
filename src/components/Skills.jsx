@@ -39,15 +39,15 @@ const Skills = () => {
                 <h2>{texts.softSkillsTitle}</h2>
             </div>
             <div className='skill-card'>
-                {isDark ? <img className='skill-img' src={handshakeWite} alt="" /> : <img className='skill-img' src={handshake} alt="" />}
+                <img className='skill-img' src={handshake} alt="" />
                 <p>{texts.softSkillsTeamWork}</p>
             </div>
             <div className='skill-card'>
-                {isDark ? <img className='skill-img' src={toolsWhite} alt="" /> : <img className='skill-img' src={tools} alt="" />}
+                <img className='skill-img' src={tools} alt="" />
                 <p>{texts.softSkillsTroubleSolutions}</p>
             </div>
             <div className='skill-card'>
-            {isDark ? <img className='skill-img' src={speakerWhite} alt="" /> : <img className='skill-img' src={speaker} alt="" />}
+                <img className='skill-img' src={speaker} alt="" />
                 <p>{texts.softSkillsComunication}</p>
             </div>
             <div className='habilities'>

@@ -28,7 +28,7 @@ const Main = () => {
     <div className="home" id='home'>
       <nav>
         <ul className="navbar">
-          <li  className="navbar-item"><a style={{color: "#54fbf0"}} href="#">{texts.navbarHome}</a></li>
+          <li  className="navbar-item"><a style={{color: "#50ff87"}} href="#">{texts.navbarHome}</a></li>
           <div className='navbar-group'>
             {isDark ? <i onClick={() => dispatch(setIsDarkThunk(false))} style={{ fontSize: "24px" }} className='bx bx-sun color'></i> : <i onClick={() => dispatch(setIsDarkThunk(true))} style={{ fontSize: "24px" }} className='bx bx-moon color'></i>}
             {isEnglish ? <div className='btn-language' onClick={() => dispatch(setIsEnglishThunk(false))}>🇪🇸</div> : <div className='btn-language' onClick={() => dispatch(setIsEnglishThunk(true))}>🇬🇧</div>}
