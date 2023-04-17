@@ -21,6 +21,8 @@ const languages = [{
     experienceDescriptionCti: 'Solución de problemas informáticos remoto, Configuración de equipos de cómputo, Configuración de multifuncionales, Solución de problemas de conectividad.',
     workTitle: 'Mi trabajo',
     workLiveDemo: 'Ir a la demostración ',
+    footerCopy: '© Angel Herrera. Todos los derechos reservados.',
+    contactTitle: 'Contactame',
   },
   en: {
     greetings: 'Hello, i am',
@@ -44,6 +46,8 @@ const languages = [{
     experienceDescriptionCti: 'Remote computer troubleshooting, Computer equipment configuration, Multifunctional configuration, Connectivity troubleshooting.',
     workTitle: 'My work',
     workLiveDemo: 'Go to live demo',
+    footerCopy: '© Angel Herrera. All rights reserved.',
+    contactTitle: 'Contact Me'
   }
 }]
 

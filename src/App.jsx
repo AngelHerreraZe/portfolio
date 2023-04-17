@@ -3,6 +3,8 @@ import Skills from './components/Skills';
 import Experience from './components/Experience';
 import About from './components/About';
 import Work from './components/Work';
+import Footer from './components/Footer';
+import Contact from './components/Contact';
 
 function App() {
   return (
@@ -12,6 +14,8 @@ function App() {
       <Skills />
       <Experience />
       <Work />
+      <Contact />
+      <Footer />
     </div>
   )
 }
