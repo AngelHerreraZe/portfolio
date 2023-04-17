@@ -158,22 +158,23 @@ p {
     grid-template-rows: minmax(100px, 40%);
     justify-items: center;
     align-items: center;
-    gap: 2rem;
+    row-gap: 2rem;
 }
 
 .skill-card {
-    width: 50%;
     text-align: center;
     background-color: var(--card-background);
     padding: 1rem;
     border-radius: 30px;
     box-shadow: 12px 12px 2px 1px rgba(164, 164, 164, 0.2);
     border: 1px solid black;
+    width: 200px;
+    height: 200px;
 }
 
 .skill-img {
-    width: 100px;
-    height: 100px;
+    width: 130px;
+    height: 130px;
 }
 
 .habilities {
