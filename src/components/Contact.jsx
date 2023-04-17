@@ -23,7 +23,7 @@ const Contact = () => {
     }, [isEnglish]);
 
     return (
-        <div id='contact' className='contact-container'>
+        <section id='contact' className='contact-container'>
             <h2 className='form-title'>{texts.contactTitle}</h2>
             <div className='contact-container-subsection'>
                 <div className='contact-modal'>
@@ -58,7 +58,7 @@ const Contact = () => {
                     <input className='send-button' type="submit" value="Send Message" />
                 </form>
             </div>
-        </div>
+        </section>
     );
 };
 

@@ -18,7 +18,7 @@ const Work = () => {
     }, [isEnglish])
 
     return (
-        <div id='work' className='work-container'>
+        <section id='work' className='work-container'>
             <h2 className='work-title'>{texts.workTitle}</h2>
             <div className='work-item'>
                 <p>Ecommerce</p>
@@ -40,7 +40,7 @@ const Work = () => {
                 <a href="https://libre-mercadeo.netlify.app/" target='_blank'> <img className='work-img' src={ecommerceReact} alt="" /> <p className='work-text'>{texts.workLiveDemo} <i className='bx bx-right-arrow-alt bx-md'></i> </p> </a>
                 <p>React + Bootstrap</p>
             </div>
-        </div>
+        </section>
     );
 };
 

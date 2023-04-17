@@ -25,7 +25,7 @@ const Main = () => {
   }, [isEnglish, isDark])
 
   return (
-    <div className="home" id='home'>
+    <section className="home" id='home'>
       <nav>
         <ul className="navbar">
           <li  className="navbar-item"><a style={{color: "#50ff87"}} href="#">{texts.navbarHome}</a></li>
@@ -47,7 +47,7 @@ const Main = () => {
         </div>
         <img src={image} className='home-img' alt="" />
       </main>
-    </div>
+    </section>
   );
 };
 
