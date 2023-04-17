@@ -506,7 +506,10 @@ p {
     }
 
     .home{
-        margin-bottom: 3.2rem;
-        height: 90vh;
+        margin-bottom: 6rem;
+        height: 100vh;
+    }
+    .navbar{
+        padding: 1rem 15% 0 15%;
     }
 }
