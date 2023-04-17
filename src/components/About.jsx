@@ -15,7 +15,7 @@ const About = () => {
         }
     },[isEnglish])
     return (
-        <div className='about-me'>
+        <div className='about-me' id='about'>
             <h2>{texts.aboutTitle}</h2>
             <p>{texts.aboutDescription}</p>
             <a href={resume} rel="noopener noreferrer" download className='cv-button'>{texts.resumeButton}</a>

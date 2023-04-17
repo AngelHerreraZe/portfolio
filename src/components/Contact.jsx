@@ -23,8 +23,8 @@ const Contact = () => {
     }, [isEnglish]);
 
     return (
-        <div className='contact-container'>
-            <h2>{texts.contactTitle}</h2>
+        <div id='contact' className='contact-container'>
+            <h2 className='form-title'>{texts.contactTitle}</h2>
             <div className='contact-container-subsection'>
                 <div className='contact-modal'>
                     <h2 className='form-title'>Talk to me</h2>

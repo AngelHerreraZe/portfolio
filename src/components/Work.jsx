@@ -18,7 +18,7 @@ const Work = () => {
     }, [isEnglish])
 
     return (
-        <div className='work-container'>
+        <div id='work' className='work-container'>
             <h2 className='work-title'>{texts.workTitle}</h2>
             <div className='work-item'>
                 <p>Ecommerce</p>

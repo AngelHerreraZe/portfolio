@@ -15,7 +15,7 @@ const Experience = () => {
         }
     }, [isEnglish])
     return (
-        <div className='experience-body'>
+        <div className='experience-body' id='experience'>
             <h2>{texts.experienceTitle}</h2>
             <div className='experience-item'>
                 <a href="https://www.anexabpo.com/" target='_blank' > <img className='experience-item-img' src={anexa} alt=""/> </a>
