@@ -512,4 +512,9 @@ p {
     .navbar{
         padding: 1rem 15% 0 15%;
     }
+    .work-text {
+        position: absolute;
+        top: 2.3rem;
+        left: .5rem;
+    }
 }
